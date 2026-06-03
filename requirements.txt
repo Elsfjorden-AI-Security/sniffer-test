@@ -1,0 +1,2 @@
+requests==2.31.0
+this-package-does-not-exist-xyz123
